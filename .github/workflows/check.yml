@@ -45,7 +45,10 @@ jobs:
         with:
           go-version-file: go.mod
           check-latest: true
-          cache: false
+          cache: true
+          cache-dependency-path: |
+            **/go.mod
+            **/go.sum
 
       - name: Check formatting
         run: |
